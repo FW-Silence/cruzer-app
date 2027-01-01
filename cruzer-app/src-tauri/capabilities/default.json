@@ -1,6 +1,0 @@
-{
-  "identifier": "default",
-  "windows": ["main"],
-  "remote": { "urls": ["https://app.cruzer-bot.com", "https://app.cruzer-bot.com/*"] },
-  "permissions": ["opener:default", "allow-open-checkpoints"]
-}
