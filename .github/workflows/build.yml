@@ -9,7 +9,7 @@ permissions:
 # Le projet est dans le sous-dossier cruzer-app/ du dépôt
 defaults:
   run:
-    working-directory: cruzer-app-1.2.0-github/cruzer-app
+    working-directory: cruzer-app/cruzer-app
 
 jobs:
   windows:
