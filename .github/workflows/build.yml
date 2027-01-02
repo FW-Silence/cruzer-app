@@ -9,7 +9,7 @@ permissions:
 # Le projet est dans le sous-dossier cruzer-app/ du dépôt
 defaults:
   run:
-    working-directory: cruzer-app-1.2.0-github/cruzer-app
+    working-directory: cruzer-app-1.3.0-github/cruzer-app
 
 jobs:
   windows:
@@ -35,7 +35,7 @@ jobs:
           TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
           TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
         with:
-          projectPath: cruzer-app-1.2.0-github/cruzer-app
+          projectPath: cruzer-app-1.3.0-github/cruzer-app
           tagName: app-v__VERSION__
           releaseName: Cruzer __VERSION__
           args: ${{ env.EXTRA }}
