@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "webviews": ["main"],
+  "remote": { "urls": ["https://app.cruzer-bot.com", "https://app.cruzer-bot.com/*"] },
+  "permissions": ["opener:default", "allow-show-checkpoints", "allow-hide-checkpoints", "allow-app-version", "allow-install-update"]
+}
